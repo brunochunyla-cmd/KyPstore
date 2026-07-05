@@ -4,8 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MishiStore | Accesorios para Gatos</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>K&P store | Accesorios para Gatos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style/style.css">
 </head>
 
 <body>
@@ -13,10 +18,9 @@
     <!-- HEADER -->
     <header>
         <nav>
-
             <div class="logo">
-                
-                <h1>MishiStore</h1>
+                <img src="assets/kyplogo.png" alt="logo de k&p">
+                <h1 class="titulo">Kira & Pelusa </h1>
             </div>
 
             <ul>
@@ -37,7 +41,7 @@
 
             <div>
 
-                <h2>Todo lo que tu gato necesita para ser feliz.</h2>
+                <h2 class="titulo">Todo lo que tu gato necesita para ser feliz.</h2>
 
                 <p>
                     Descubrí nuestra colección de accesorios diseñados para brindar
@@ -49,7 +53,7 @@
             </div>
 
             <div>
-                <img src="img/hero-cat.jpg" alt="Gato jugando">
+                <img src="assets/hero.png" alt="Gato jugando">
             </div>
 
         </section>
@@ -57,7 +61,7 @@
         <!-- CATEGORÍAS -->
         <section id="categorias">
 
-            <h2>Nuestras categorías</h2>
+            <h2 class="titulo">Nuestras categorías</h2>
 
             <div>
 
@@ -92,68 +96,137 @@
 
             <div>
 
-                <article>
-
-                    <img src="img/cama.jpg" alt="Cama para gato">
-
-                    <h3>Cama Nube</h3>
-
-                    <p>
-                        Máxima comodidad con tela ultra suave.
-                    </p>
-
-                    <strong>$29.990</strong>
-
-                    <button>Comprar</button>
-
+                <article id="carouselCama" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselCama" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselCama" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselCama" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/cama1.jpg" class="d-block w-100" alt="cama para gatos">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/cama2.jpg" class="d-block w-100" alt="cama para gatos con medidas">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/cama3.jpg" class="d-block w-100"
+                                alt="gatito jugando con un pompon en la cama para gatos">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCama"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselCama"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </article>
 
-                <article>
-
-                    <img src="img/rascador.jpg" alt="Rascador">
-
-                    <h3>Torre Rascadora</h3>
-
-                    <p>
-                        Tres niveles de diversión para tu mascota.
-                    </p>
-
-                    <strong>$64.990</strong>
-
-                    <button>Comprar</button>
-
+                <article id="carouselRascador" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselRascador" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselRascador" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselRascador" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/rascador.jpg" class="d-block w-100" alt="rascador para gatos">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/rascador2.jpg" class="d-block w-100"
+                                alt="rascador para gatos en distintas posiciones">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/rascador3.jpg" class="d-block w-100" alt="rascador para gatos de cerca">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselRascador"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselRascador"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </article>
 
-                <article>
-
-                    <img src="img/fuente.jpg" alt="Fuente de agua">
-
-                    <h3>Fuente Automática</h3>
-
-                    <p>
-                        Agua limpia y fresca durante todo el día.
-                    </p>
-
-                    <strong>$39.990</strong>
-
-                    <button>Comprar</button>
-
+                <article id="carouselFuente" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselFuente" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselFuente" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselFuente" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/fuente.jpg" class="d-block w-100" alt="fuente de agua para gatos">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/fuentemedidas.jpg" class="d-block w-100"
+                                alt="imagen de la fuente con sus medidas">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/fuentedato.jpg" class="d-block w-100"
+                                alt="imagen de la fuente con un gato y sus datos">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselFuente"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselFuente"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </article>
 
-                <article>
-
-                    <img src="img/juguetes.jpg" alt="Kit de juguetes">
-
-                    <h3>Kit de Juguetes</h3>
-
-                    <p>
-                        Cinco juguetes para horas de entretenimiento.
-                    </p>
-
-                    <strong>$14.990</strong>
-
-                    <button>Comprar</button>
-
+                <article id="carouselkit" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselkit" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselkit" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselkit" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="assets/kitdejuguetes.jpg" class="d-block w-100" alt="juguetes para gatos">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/kit2.jpg" class="d-block w-100"
+                                alt="juguetes para gatos en distintas posiciones">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="assets/kit3.jpg" class="d-block w-100" alt="tubo para gatos con juguetes">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselkit"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselkit"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </article>
 
             </div>
@@ -163,7 +236,7 @@
         <!-- BENEFICIOS -->
         <section>
 
-            <h2>¿Por qué elegir MishiStore?</h2>
+            <h2 class="titulo">¿Por qué elegir MishiStore?</h2>
 
             <div>
 
@@ -189,7 +262,7 @@
         <!-- OPINIONES -->
         <section id="opiniones">
 
-            <h2>Lo que dicen nuestros clientes</h2>
+            <h2 class="titulo">Lo que dicen nuestros clientes</h2>
 
             <article>
 
@@ -232,7 +305,7 @@
         <!-- NEWSLETTER -->
         <section>
 
-            <h2>Recibí descuentos exclusivos</h2>
+            <h2 class="titulo">Recibí descuentos exclusivos</h2>
 
             <p>
                 Suscribite para enterarte primero de nuestras promociones.
