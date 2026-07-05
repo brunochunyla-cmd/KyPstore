@@ -1,15 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 html {
     scroll-behavior: smooth;
     font-family: 'Open Sans', sans-serif;
-}
-
-header nav {
-    display: flex;
-    justify-content: space-between;
-    background-color: #2D6A8A;
-    align-items: center;
 }
 
 body {
@@ -18,4 +17,184 @@ body {
 
 .titulo {
     font-family: 'poppins', sans-serif;
+}
+
+/* --HEADER-- */
+header nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 100px;
+    width: 100px;
+}
+
+header nav ul a {
+
+    box-shadow: 0px 4px 4px #00000040;
+    border-radius: 8px;
+
+}
+
+
+header nav ul a:hover {
+    background-color: #A8D5BA;
+    color: #F28C8C;
+
+}
+
+.nav-item {
+    padding: 8px 16px;
+}
+
+.nav-link {
+    background-color: #F28C8C;
+    color: #A8D5BA;
+    padding: 8px 16px;
+}
+
+/* ----main---- */
+p {
+    color: #333333;
+}
+
+/* ----hero---- */
+.hero img {
+    width: 100%;
+    height: auto;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    background-color: #9177A3;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero p {
+    color: #ffffff;
+}
+
+.btn-hero {
+    display: inline-block;
+    background-color: #F28C8C;
+    text-decoration: none;
+    color: #A8D5BA;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-hero:hover {
+    background-color: #A8D5BA;
+    color: #F28C8C;
+}
+
+/* ----categorias---- */
+
+#categorias {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.categoria-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.categoria-grid article {
+    background-color: #F28C8C;
+    color: #A8D5BA;
+    border-radius: 8px;
+    transition: 0.3s;
+    padding: 20px;
+}
+
+/* ----PRODUCTOS---- */
+.carousel-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.producto-info {
+    background-color: #2D6A8A;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.producto-info strong {
+    font-size: 40px;
+}
+
+.producto-info a {
+    display: flex;
+    flex-direction: column;
+    background-color: #F28C8C;
+    text-decoration: none;
+    color: #A8D5BA;
+    padding: 5px;
+    border-radius: 3px;
+    transition-duration: 0.3s;
+}
+
+.producto-info a:hover {
+    background-color: #A8D5BA;
+    color: #F28C8C;
+}
+
+/* ----BENEFICIOS---- */
+.beneficios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.beneficios article {
+    background-color: #2D6A8A;
+    padding: 15px;
+    border-radius: 5px;
+    transition-duration: 0.3s;
+}
+
+.beneficios article:hover {
+    background-color: #F28C8C;
+    cursor: pointer;
+}
+
+.opiniones-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.opiniones-grid article {
+    background-color: #2D6A8A;
+    padding: 20px;
+    border-radius: 8px;
+    transition-duration: 0.3s;
+}
+
+.opiniones-grid article:hover {
+    background-color: #F28C8C;
+    cursor: pointer;
+}
+/* ----newsletter---- */
+.newsletter{
+    text-align: center;
 }
