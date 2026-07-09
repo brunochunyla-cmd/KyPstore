@@ -17,6 +17,7 @@ body {
 
 .titulo {
     font-family: 'poppins', sans-serif;
+    text-align: center;
 }
 
 /* --HEADER-- */
@@ -179,31 +180,25 @@ p {
     cursor: pointer;
 }
 
-#opiniones {
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-content: center;
-    gap: 20px;
-    text-align: center;
 
-}
-
-/* .opiniones-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    justify-content: center;
-    gap: 20px;
-    text-align: center;
-} */
 
 .opiniones-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+
+.opiniones-grid article {
     background-color: #2D6A8A;
     padding: 20px;
     border-radius: 8px;
     transition-duration: 0.3s;
+    margin: 10px;
 }
 
-.opiniones-grid:hover {
+.opiniones-grid article:hover {
     background-color: #F28C8C;
     cursor: pointer;
 }
@@ -255,6 +250,7 @@ p {
     align-items: center;
     text-align: center;
     gap: 20px;
+    padding: 10px;
 }
 
 .mishistore {
@@ -326,15 +322,17 @@ p {
         text-align: center;
         margin: 30px;
     }
-    .newsletter form{
+
+    .newsletter form {
         padding: 30px;
         width: 400px;
     }
-    #contacto{
+
+    #contacto {
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .mailtel{
+    .mailtel {
         background-color: #9177A3;
         border-radius: 8px;
         margin: 15px;
